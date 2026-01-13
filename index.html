@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REach MEter // OSINT TERMINAL</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="terminal-container">
+        <div class="scan-line"></div>
+        <div class="header">
+            <pre>
+  _____  ______           _        __  __ ______ _             
+ |  __ \|  ____|         | |      |  \/  |  ____| |            
+ | |__) | |__   __ _  ___| |__    | \  / | |__  | |_ ___ _ __  
+ |  _  /|  __| / _` |/ __| '_ \   | |\/| |  __| | __/ _ \ '__| 
+ | | \ \| |___| (_| | (__| | | |  | |  | | |____| ||  __/ |    
+ |_|  \_\______\__,_|\___|_| |_|  |_|  |_|______|\__\___|_|    
+            </pre>
+            <p class="subtitle">>> SOCIAL MEDIA QUANT v1.0.4</p>
+        </div>
+
+        <div class="input-section">
+            <label for="username-input">>> TARGET_IDENTIFIER [USERNAME]:</label>
+            <div class="input-wrapper">
+                <span class="prompt">root@osint:~#</span>
+                <input type="text" id="username-input" placeholder="Enter username..." autocomplete="off" autofocus>
+            </div>
+            
+            <div id="manual-inputs" class="manual-inputs hidden"></div>
+
+            <button id="scan-btn" class="action-btn">retre++-08 Get data</button>
+            <div id="validation-error" class="error-msg hidden"></div>
+        </div>
+
+        <div id="logs-area" class="logs hidden"></div>
+
+        <div id="result-area" class="result hidden">
+            <!-- Dossier content will be injected here -->
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
